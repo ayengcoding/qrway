@@ -46,4 +46,4 @@ If Qrway adds features that change data handling (for example optional advertisi
 [support email]
 
 
-No account is used. Premium is handled by Google Play. See https://ayengcoding.github.io/qrway/privacy.html
+No account is used. Premium is handled by Google Play. See https://qrway.ayengcoding.com/privacy.html

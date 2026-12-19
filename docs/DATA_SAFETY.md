@@ -33,7 +33,7 @@ For all ML Kit features, "used for diagnostics and usage analytics": device info
 - Ads: **No ads** in 1.0.0.
 - Target audience: 13+ / general audience; not designed for children.
 - Permissions: CAMERA (scanning), VIBRATE (scan feedback), SET_ALARM (timer action), WRITE_EXTERNAL_STORAGE maxSdk 28 only. No QUERY_ALL_PACKAGES; package visibility uses a narrow `<queries>` block (launcher apps for the "Launch app" action).
-- Account creation: none. Login: none. (Account deletion link in Play Console: https://ayengcoding.github.io/qrway/delete-account.html)
+- Account creation: none. Login: none. (Account deletion link in Play Console: https://qrway.ayengcoding.com/delete-account.html)
 - Privacy policy URL: required; host `docs/PRIVACY_POLICY.md` after review.
 
 
