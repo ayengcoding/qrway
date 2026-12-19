@@ -7,7 +7,7 @@ _Draft prepared for review before publication. Replace the bracketed items, have
 **Effective date:** [date]
 
 ## Summary
-Qrway is an offline QR code scanner, generator and workflow tool. Accounts are optional. It has no backend server of its own, no analytics SDK and no advertising. Qrway does not upload your scans, generated codes or workflows.
+Qrway is an offline QR code scanner, generator and workflow tool. It has no accounts, no backend server of its own, no analytics SDK and no advertising. Qrway does not upload your scans, generated codes or workflows.
 
 ## Data processed on your device
 | Data | Why | Where it stays |
@@ -46,9 +46,4 @@ If Qrway adds features that change data handling (for example optional advertisi
 [support email]
 
 
-## Optional account and Premium (added with Firebase and Google Play Billing)
-
-- **Account (optional).** If you create one, Firebase Authentication (Google LLC) processes your email address, user ID, sign-in method, and, for Google sign-in, your name and Google account ID, plus technical data such as IP address needed to run the service. It is used only to sign you in. Delete the account in Settings > Account; this deletes it from Firebase.
-- **Premium.** Subscriptions are processed by Google Play. Qrway receives only the entitlement (active or not) and caches it on the phone for up to 7 days for offline use. When signed in, a SHA-256 hash of your user ID is passed to Google Play as the obfuscated account ID.
-- Scans, generated codes, workflows and history stay on the device and are not uploaded.
-- *Before publishing:* host this policy at a public URL you own and enter it in Play Console and Firebase; add your contact email. Do not claim "no data collected": email and identifiers are collected when an account exists.
+No account is used. Premium is handled by Google Play. See https://ayengcoding.github.io/qrway/privacy.html

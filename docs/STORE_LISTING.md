@@ -5,7 +5,7 @@
 
 **Full description:**
 
-Qrway is a fast, private QR code and barcode toolkit that works completely offline. Your scans stay on your phone. No ads. Sign-in is optional.
+Qrway is a fast, private QR code and barcode toolkit that works completely offline. Your scans stay on your phone. No ads. No account needed.
 
 SCAN
 • Live scanner for QR codes and common barcodes (EAN, UPC, Code 128, Data Matrix, PDF417, Aztec and more)

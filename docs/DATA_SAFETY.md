@@ -33,13 +33,9 @@ For all ML Kit features, "used for diagnostics and usage analytics": device info
 - Ads: **No ads** in 1.0.0.
 - Target audience: 13+ / general audience; not designed for children.
 - Permissions: CAMERA (scanning), VIBRATE (scan feedback), SET_ALARM (timer action), WRITE_EXTERNAL_STORAGE maxSdk 28 only. No QUERY_ALL_PACKAGES; package visibility uses a narrow `<queries>` block (launcher apps for the "Launch app" action).
-- Account creation: optional, email + password or Google sign-in (Firebase Authentication). Account deletion is available in the app (Settings > Account); you must also provide a public web page for deletion requests in Play Console.
+- Account creation: none. Login: none. (Account deletion link in Play Console: https://ayengcoding.github.io/qrway/delete-account.html)
 - Privacy policy URL: required; host `docs/PRIVACY_POLICY.md` after review.
 
 
-## Changes for Firebase Authentication and Play Billing (verify in the Play Console form)
-
-- Collected when an account exists: **Email address**, **User IDs** (Firebase uid), and for Google sign-in **Name**. Purpose: App functionality, Account management. Linked to the user. Not shared for advertising. Processed by Firebase (Google) as a service provider.
-- Purchases: processed by Google Play; declare "Purchase history" only if you add server-side storage (none today).
-- Permissions added: INTERNET is now needed by the app itself (Firebase); VIBRATE; Billing adds com.android.vending.BILLING.
-- The Firebase Authentication SDK may collect diagnostics/installation identifiers. Re-check Firebase's data disclosure page before submitting; if you later add Analytics or Crashlytics, update this form.
+## Play Billing
+Purchases are processed by Google Play; the app holds no purchase history. Permissions added: INTERNET (merged by ML Kit and Billing), VIBRATE, com.android.vending.BILLING.
