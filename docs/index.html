@@ -691,7 +691,11 @@
       .header-search {
         display: none;
       }
-      .play-btn {
+      .play-header {
+        display: none;
+      }
+      .play-float {
+        display: inline-flex;
         position: fixed;
         right: 16px;
         bottom: 16px;
@@ -721,6 +725,10 @@
       display: inline-flex;
       align-items: center;
       margin-bottom: 6px;
+    }
+
+    .play-float {
+      display: none;
     }
 
     .play-btn img {
@@ -1147,5 +1155,6 @@
       }
     })();
   </script>
+  <a class="play-btn play-float" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="google-play-badge.png" alt="Get it on Google Play" /></a>
 </body>
 </html>
