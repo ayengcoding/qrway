@@ -693,9 +693,14 @@
       }
     }
 
-    .play-btn { margin-left: auto; position: sticky; right: 0; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; margin-block: 5px; border-radius: 9px; background: var(--brand); color: #fff !important; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 0 0 8px var(--bg-header); }
-    .play-btn:hover { filter: brightness(1.1); }
-    .play-btn small { font-weight: 500; opacity: .85; }
+    .play-btn { margin-left: auto; position: sticky; right: 0; display: inline-flex; align-items: center; margin-block: 4px; line-height: 0; border-radius: 9px; flex: none; transition: transform .15s ease; box-shadow: 0 0 0 8px var(--bg-header); }
+    .play-btn img { height: 40px; width: auto; display: block; }
+    .play-btn:hover { transform: translateY(-1px); }
+    @media (max-width: 960px) {
+      .play-btn { position: fixed; right: 14px; bottom: 14px; margin: 0; z-index: 60; box-shadow: 0 6px 18px rgba(0,0,0,.35); border-radius: 10px; }
+      .play-btn img { height: 44px; }
+      body { padding-bottom: 72px; }
+    }
     .feature-list { list-style: none; display: grid; gap: 14px; margin: 18px 0 8px; }
     .feature-list li { padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--bg-surface); }
     .feature-list li strong { display: block; margin-bottom: 4px; }
@@ -739,7 +744,7 @@
       <a class="subnav-tab" href="#privacy-policy">Privacy Policy</a>
       <a class="subnav-tab" href="#data-deletion">Your Data</a>
       <a class="subnav-tab" href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
-      <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" title="Qrway on Google Play (link goes live after publishing)"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg><span>Get it on Google Play</span></a>
+      <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="google-play-badge.png" alt="Get it on Google Play" /></a>
     </nav>
   </header>
 
