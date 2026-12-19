@@ -1,5 +1,86 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delete your account - Qrway</title><style>body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.6;color:#0b1230;background:#fff}h1{font-size:1.9rem}h2{margin-top:2rem;font-size:1.25rem}a{color:#1d4ed8}code{background:#eef2ff;padding:2px 5px;border-radius:4px}footer{margin-top:3rem;font-size:.85rem;color:#555}@media(prefers-color-scheme:dark){body{background:#0b1230;color:#e8ecff}a{color:#8ab4ff}code{background:#1a2250}footer{color:#aab}}header.top{position:sticky;top:0;background:Canvas;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(120,130,170,.25);margin-bottom:12px}header.top .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}header.top .brand img{width:36px;height:36px;border-radius:9px}nav.menu{display:flex;gap:18px}nav.menu a{text-decoration:none;padding:6px 2px}nav.menu a[aria-current=page]{font-weight:700;border-bottom:2px solid currentColor}#tg{display:none;background:none;border:1px solid rgba(120,130,170,.5);border-radius:8px;width:44px;height:40px;font-size:22px;color:inherit;cursor:pointer}@media(max-width:600px){#tg{display:block}nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:Canvas;border-bottom:1px solid rgba(120,130,170,.4);box-shadow:0 8px 16px rgba(0,0,0,.15)}nav.menu.open{display:flex}nav.menu a{padding:14px 8px;border-top:1px solid rgba(120,130,170,.2)}}
-</style></head><body><header class="top"><a class="brand" href="index.html"><img src="icon.png" alt="">Qrway</a><button id="tg" aria-label="Menu" aria-expanded="false" aria-controls="m">&#9776;</button><nav id="m" class="menu"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="delete-account.html" aria-current="page">Your data</a><a href="https://github.com/ayengcoding/qrway/issues">Support</a></nav></header><script>var b=document.getElementById("tg"),m=document.getElementById("m");b.onclick=function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)};m.onclick=function(e){if(e.target.tagName=="A")m.classList.remove("open")}</script><h1>Qrway has no accounts</h1><p>Qrway does not create accounts and does not collect personal information on a server, so there is no account or cloud data to delete.</p>
-<h2>Remove the data on your phone</h2><ul><li>Clear scan history: Qrway &rarr; Settings &rarr; clear history.</li><li>Remove everything: uninstall Qrway (Android Settings &rarr; Apps &rarr; Qrway &rarr; Uninstall), or Clear storage.</li></ul>
-<h2>Premium subscription</h2><p>Subscriptions are handled by Google Play. Cancel in Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions. Refund and purchase history requests go through Google Play.</p>
-<h2>Questions</h2><p>Open an issue at <a href="https://github.com/ayengcoding/qrway/issues">github.com/ayengcoding/qrway/issues</a> (do not post personal data).</p><footer>Qrway &middot; <a href="https://github.com/ayengcoding/qrway">github.com/ayengcoding/qrway</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Data &amp; Deletion — Qrway</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#ffffff; --surface:#f8fafc; --border:#e5e7eb; --text:#111827; --muted:#4b5563; --subtle:#6b7280; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; -webkit-font-smoothing:antialiased; }
+    .container { max-width:1080px; margin:0 auto; padding:0 24px; }
+    header { position:sticky; top:0; z-index:40; background:rgba(255,255,255,0.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+    .nav-inner { height:64px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; font-size:16px; letter-spacing:-0.02em; }
+    .brand img { width:30px; height:30px; border-radius:8px; object-fit:cover; }
+    nav { display:flex; align-items:center; gap:24px; }
+    nav a { text-decoration:none; color:var(--muted); font-size:14px; font-weight:500; transition:color .15s ease; }
+    nav a:hover, nav a.active { color:var(--text); font-weight:600; }
+    .doc-body { max-width:780px; padding:48px 0 64px; }
+    h1 { font-size:36px; font-weight:800; letter-spacing:-0.03em; margin-bottom:10px; }
+    .lead { color:var(--muted); font-size:16px; margin-bottom:32px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:18px; }
+    .card h2 { font-size:18px; font-weight:700; margin-bottom:10px; }
+    .card p { font-size:15px; color:var(--muted); }
+    .card ul { padding-left:20px; display:grid; gap:10px; color:var(--muted); font-size:15px; }
+    .card li strong { color:var(--text); }
+    .card a { color:var(--text); font-weight:600; }
+    footer { border-top:1px solid var(--border); padding:28px 0 40px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:13.5px; color:var(--subtle); }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--text); }
+    @media (max-width:720px) { nav { gap:14px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="icon.png" alt="Qrway icon" /><span>Qrway</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html#overview">Overview</a>
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="active" href="delete-account.html">Your Data</a>
+        <a href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-body">
+      <h1>Qrway has no accounts</h1>
+      <p class="lead">Qrway does not create accounts and does not collect personal information on a server, so there is no account or cloud data to delete.</p>
+
+      <section class="card">
+        <h2>Remove the data on your phone</h2>
+        <ul>
+          <li><strong>Clear scan history:</strong> Qrway &rarr; Settings &rarr; Clear history.</li>
+          <li><strong>Remove everything:</strong> Uninstall Qrway (Android Settings &rarr; Apps &rarr; Qrway &rarr; Uninstall), or tap Clear storage.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Premium subscription</h2>
+        <p>Subscriptions are handled by Google Play. Cancel in Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions. Refund and purchase history requests go through Google Play.</p>
+      </section>
+
+      <section class="card">
+        <h2>Questions</h2>
+        <p>Open an issue at <a href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">github.com/ayengcoding/qrway/issues</a> (please do not post personal data).</p>
+      </section>
+    </div>
+
+    <footer>
+      <span>Qrway &middot; Offline QR Scanner &amp; Workflows</span>
+      <span>
+        <a href="index.html">Home</a> &middot;
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="https://github.com/ayengcoding/qrway" target="_blank" rel="noopener">github.com/ayengcoding/qrway</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>

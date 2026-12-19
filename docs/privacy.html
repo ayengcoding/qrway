@@ -1,18 +1,83 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy - Qrway</title><style>body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.6;color:#0b1230;background:#fff}h1{font-size:1.9rem}h2{margin-top:2rem;font-size:1.25rem}a{color:#1d4ed8}code{background:#eef2ff;padding:2px 5px;border-radius:4px}footer{margin-top:3rem;font-size:.85rem;color:#555}@media(prefers-color-scheme:dark){body{background:#0b1230;color:#e8ecff}a{color:#8ab4ff}code{background:#1a2250}footer{color:#aab}}header.top{position:sticky;top:0;background:Canvas;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(120,130,170,.25);margin-bottom:12px}header.top .brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:inherit}header.top .brand img{width:36px;height:36px;border-radius:9px}nav.menu{display:flex;gap:18px}nav.menu a{text-decoration:none;padding:6px 2px}nav.menu a[aria-current=page]{font-weight:700;border-bottom:2px solid currentColor}#tg{display:none;background:none;border:1px solid rgba(120,130,170,.5);border-radius:8px;width:44px;height:40px;font-size:22px;color:inherit;cursor:pointer}@media(max-width:600px){#tg{display:block}nav.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:Canvas;border-bottom:1px solid rgba(120,130,170,.4);box-shadow:0 8px 16px rgba(0,0,0,.15)}nav.menu.open{display:flex}nav.menu a{padding:14px 8px;border-top:1px solid rgba(120,130,170,.2)}}
-</style></head><body><header class="top"><a class="brand" href="index.html"><img src="icon.png" alt="">Qrway</a><button id="tg" aria-label="Menu" aria-expanded="false" aria-controls="m">&#9776;</button><nav id="m" class="menu"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="delete-account.html">Your data</a><a href="https://github.com/ayengcoding/qrway/issues">Support</a></nav></header><script>var b=document.getElementById("tg"),m=document.getElementById("m");b.onclick=function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)};m.onclick=function(e){if(e.target.tagName=="A")m.classList.remove("open")}</script><h1>Privacy Policy</h1><p>Last updated: December 19, 2026. This policy covers the Qrway Android app (package <code>com.qrway.app</code>), published by ayengcoding ("we").</p>
-<h2>Summary</h2><p>Qrway works on your phone. Your scans, generated codes, history, saved items and workflows stay on your device and are not uploaded to us. There is no Qrway account, no server of our own, no advertising and no analytics. Premium is an optional subscription handled by Google Play.</p>
-<h2>Information we process</h2>
-<ul>
-<li><strong>Camera.</strong> Used only while the Scan screen is open to read codes. Frames are analysed on the device by Google ML Kit's bundled barcode model and are never saved or uploaded by Qrway.</li>
-<li><strong>Content stored on your phone.</strong> Scan history (can be turned off), codes you create, favorites, workflows, activity feed and settings are kept in the app's private storage and excluded from cloud backup. Clear history in Settings or uninstall the app to remove it.</li>
-<li><strong>Images and files.</strong> QR images are saved to Pictures/Qrway only when you tap Save. Files you import or export go only where you choose with Android's file picker.</li>
-<li><strong>Premium subscription.</strong> Purchases are processed by Google Play; we never see your payment card. The app receives only whether your subscription is active and caches that on the phone for up to 7 days for offline use.</li>
-<li><strong>Google ML Kit.</strong> The barcode model is bundled and runs offline. Google's SDK may send anonymous diagnostic and performance data to Google; it does not include images or barcode contents.</li></ul>
-<h2>Opening links and other apps</h2><p>Qrway shows the destination and asks before opening a website or another app. Calls, SMS and email are only prepared; you send them yourself. Wi-Fi is never joined automatically. Workflows use only built-in actions and need your confirmation for anything that leaves the app.</p>
-<h2>Sharing</h2><p>We do not sell or share personal data. Google Play (subscriptions) and Google ML Kit act as service providers under Google's terms and <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
-<h2>Retention and deletion</h2><p>On-device data is removed when you clear it or uninstall the app. Qrway keeps no account data. See <a href="delete-account.html">deleting your data</a>.</p>
-<h2>Permissions</h2><p>Camera (scanning), Internet (Google Play subscriptions and ML Kit diagnostics), Vibrate (feedback after a scan), Set alarm (lets a workflow ask your clock app to start a timer), and on Android 9 and older only, storage (to save PNG files).</p>
-<h2>Children</h2><p>Qrway is a general utility and is not directed at children under 13.</p>
-<h2>Security</h2><p>Your data stays in the app's private storage on your phone, and we collect as little as possible.</p>
-<h2>Changes</h2><p>We will update this page when the app's data practices change and revise the date above.</p>
-<h2>Contact</h2><p>Questions: open an issue at <a href="https://github.com/ayengcoding/qrway/issues">github.com/ayengcoding/qrway/issues</a> (do not post personal data publicly).</p><footer>Qrway &middot; <a href="https://github.com/ayengcoding/qrway">github.com/ayengcoding/qrway</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Qrway</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#ffffff; --surface:#f8fafc; --border:#e5e7eb; --text:#111827; --muted:#4b5563; --subtle:#6b7280; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; -webkit-font-smoothing:antialiased; }
+    .container { max-width:1080px; margin:0 auto; padding:0 24px; }
+    header { position:sticky; top:0; z-index:40; background:rgba(255,255,255,0.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid var(--border); }
+    .nav-inner { height:64px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; font-size:16px; letter-spacing:-0.02em; }
+    .brand img { width:30px; height:30px; border-radius:8px; object-fit:cover; }
+    nav { display:flex; align-items:center; gap:24px; }
+    nav a { text-decoration:none; color:var(--muted); font-size:14px; font-weight:500; transition:color .15s ease; }
+    nav a:hover, nav a.active { color:var(--text); font-weight:600; }
+    .doc-body { max-width:780px; padding:48px 0 64px; }
+    h1 { font-size:36px; font-weight:800; letter-spacing:-0.03em; margin-bottom:10px; }
+    .meta { color:var(--subtle); font-size:14px; margin-bottom:32px; }
+    code { background:var(--surface); border:1px solid var(--border); padding:2px 6px; border-radius:6px; font-size:13px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:24px; margin-bottom:18px; }
+    .card h2 { font-size:18px; font-weight:700; margin-bottom:10px; }
+    .card p { font-size:15px; color:var(--muted); }
+    .card ul { padding-left:20px; display:grid; gap:10px; color:var(--muted); font-size:15px; }
+    .card li strong { color:var(--text); }
+    footer { border-top:1px solid var(--border); padding:28px 0 40px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; font-size:13.5px; color:var(--subtle); }
+    footer a { color:var(--muted); text-decoration:none; }
+    footer a:hover { color:var(--text); }
+    @media (max-width:720px) { nav { gap:14px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><img src="icon.png" alt="Qrway icon" /><span>Qrway</span></a>
+      <nav aria-label="Primary">
+        <a href="index.html#overview">Overview</a>
+        <a href="index.html#features">Features</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="delete-account.html">Your Data</a>
+        <a href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-body">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 19, 2026 &middot; Covers the Qrway Android app (<code>com.qrway.app</code>), published by ayengcoding.</p>
+
+      <section class="card">
+        <h2>Summary</h2>
+        <p>Qrway works on your phone. Your scans, generated codes, history, saved items and workflows stay on your device and are not uploaded to us. There is no Qrway account, no server of our own, no advertising and no analytics. Premium is an optional subscription handled by Google Play.</p>
+      </section>
+
+      <section class="card">
+        <h2>Information we process</h2>
+        <ul>
+          <li><strong>Camera.</strong> Used only while the Scan screen is open to read codes. Frames are analysed on the device by Google ML Kit's bundled barcode model and are never saved or uploaded by Qrway.</li>
+          <li><strong>Content stored on your phone.</strong> Scan history (can be turned off), codes you create, favorites, workflows, activity feed and settings are kept in the app's private storage and excluded from cloud backup. Clear history in Settings or uninstall the app to remove it.</li>
+          <li><strong>Images and files.</strong> QR images are saved to <code>Pictures/Qrway</code> only when you tap Save. Files you import or export go only where you choose with Android's file picker.</li>
+          <li><strong>Premium subscription.</strong> Purchases are processed by Google Play; we never see your payment card. The app receives only whether your subscription is active and caches that on the phone for up to 7 days for offline use.</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      <span>Qrway &middot; Offline QR Scanner &amp; Workflows</span>
+      <span>
+        <a href="index.html">Home</a> &middot;
+        <a href="delete-account.html">Your Data</a> &middot;
+        <a href="https://github.com/ayengcoding/qrway" target="_blank" rel="noopener">github.com/ayengcoding/qrway</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
