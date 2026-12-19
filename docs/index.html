@@ -21,10 +21,10 @@
       --text-main: #111827;
       --text-secondary: #4b5563;
       --text-muted: #6b7280;
-      --brand: #e11d48;
-      --brand-light: #fef2f2;
-      --brand-border: #fecdd3;
-      --brand-glow: rgba(225, 29, 72, 0.06);
+      --brand: #2563eb;
+      --brand-light: #eff6ff;
+      --brand-border: #bfdbfe;
+      --brand-glow: rgba(37, 99, 235, 0.08);
       --radius-card: 14px;
       --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
       --shadow-hover: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
@@ -43,10 +43,10 @@
       --text-main: #f9fafb;
       --text-secondary: #9ca3af;
       --text-muted: #6b7280;
-      --brand: #f43f5e;
-      --brand-light: rgba(244, 63, 94, 0.14);
-      --brand-border: rgba(244, 63, 94, 0.3);
-      --brand-glow: rgba(244, 63, 94, 0.09);
+      --brand: #3b82f6;
+      --brand-light: rgba(59, 130, 246, 0.14);
+      --brand-border: rgba(59, 130, 246, 0.35);
+      --brand-glow: rgba(59, 130, 246, 0.1);
       color-scheme: dark;
     }
 
@@ -467,6 +467,65 @@
       color: var(--text-main);
     }
 
+    .brand-link {
+      color: var(--brand);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    .callout {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--brand-light);
+      border: 1px solid var(--brand-border);
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: var(--text-main);
+    }
+
+    .callout svg {
+      flex-shrink: 0;
+      color: var(--brand);
+      margin-top: 2px;
+    }
+
+    .step-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--brand);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
     .doc-footer {
       border-top: 1px solid var(--border-color);
       padding: 22px 0 0;
@@ -764,13 +823,16 @@
           <p class="lead">Fast, on-device QR and barcode recognition powered by Google ML Kit — no internet connection required.</p>
         </section>
         <section class="doc-section">
+          <div class="callout">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <div><strong>Offline &amp; Private:</strong> All scanning, QR generation, and workflows run locally on your Android device. Review our <a class="brand-link" href="#privacy-policy">Privacy Policy</a> anytime.</div>
+          </div>
           <h2>Supported Formats &amp; Controls</h2>
           <p class="section-desc">Point your camera at any code or import an image from your gallery. Qrway automatically detects the format and shows a safe preview before taking action.</p>
-          <ul class="info-list">
-            <li><strong>2D &amp; 1D Barcodes:</strong> QR Code, EAN-8, EAN-13, UPC-A, UPC-E, Code 39, Code 93, Code 128, ITF, Codabar, Data Matrix, PDF417, and Aztec.</li>
-            <li><strong>Camera Controls:</strong> Toggle flashlight in low light, pause/resume the live viewfinder, or enable continuous scanning for batch work.</li>
-            <li><strong>Gallery Import:</strong> Scan QR codes or barcodes directly from screenshots or saved photos without using the camera.</li>
-            <li><strong>Link Safety Preview:</strong> Every URL is shown in full before opening, and unsafe or malformed links are blocked automatically.</li>
+          <ul class="step-list">
+            <li class="step-item"><span class="step-num">1</span><div><strong>2D &amp; 1D Barcodes:</strong> QR Code, EAN-8, EAN-13, UPC-A, UPC-E, Code 39, Code 93, Code 128, ITF, Codabar, Data Matrix, PDF417, and Aztec.</div></li>
+            <li class="step-item"><span class="step-num">2</span><div><strong>Camera Controls:</strong> Toggle flashlight in low light, pause/resume the live viewfinder, or enable continuous scanning for batch work.</div></li>
+            <li class="step-item"><span class="step-num">3</span><div><strong>Gallery Import &amp; Link Safety:</strong> Scan from screenshots or saved photos, and preview every URL in full before opening.</div></li>
           </ul>
         </section>
       </div>
