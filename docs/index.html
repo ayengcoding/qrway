@@ -299,14 +299,21 @@
 
     .hero-banner {
       position: relative;
-      padding: 40px 0 32px;
+      margin: 0 -48px 36px;
+      padding: 40px 48px 32px;
       border-bottom: 1px solid var(--border-subtle);
-      margin-bottom: 36px;
       background-image:
         radial-gradient(circle at 18% 20%, var(--brand-glow), transparent 55%),
-        linear-gradient(to right, var(--border-subtle) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--border-subtle) 1px, transparent 1px);
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
       background-size: 100% 100%, 28px 28px, 28px 28px;
+    }
+
+    [data-theme="dark"] .hero-banner {
+      background-image:
+        radial-gradient(circle at 18% 20%, var(--brand-glow), transparent 55%),
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
     }
 
     .eyebrow {
@@ -589,6 +596,10 @@
       }
       .doc-main {
         padding: 0 20px 56px;
+      }
+      .hero-banner {
+        margin: 0 -20px 28px;
+        padding: 32px 20px 24px;
       }
       .card-grid {
         grid-template-columns: 1fr;
