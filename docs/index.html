@@ -643,8 +643,8 @@
     <nav class="header-subnav" aria-label="Primary navigation">
       <a class="subnav-tab active" href="index.html">Documentation</a>
       <a class="subnav-tab" href="https://github.com/ayengcoding/qrway" target="_blank" rel="noopener">GitHub</a>
-      <a class="subnav-tab" href="privacy.html">Privacy Policy</a>
-      <a class="subnav-tab" href="delete-account.html">Your Data</a>
+      <a class="subnav-tab" href="#privacy-policy">Privacy Policy</a>
+      <a class="subnav-tab" href="#data-deletion">Your Data</a>
       <a class="subnav-tab" href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
     </nav>
   </header>
@@ -667,8 +667,8 @@
 
       <div class="sidebar-group">
         <div class="sidebar-group-title">Legal &amp; Support</div>
-        <a class="sidebar-link" href="privacy.html">Privacy Policy</a>
-        <a class="sidebar-link" href="delete-account.html">Your Data &amp; Deletion</a>
+        <a class="sidebar-link" href="#privacy-policy">Privacy Policy</a>
+        <a class="sidebar-link" href="#data-deletion">Your Data &amp; Deletion</a>
         <a class="sidebar-link" href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Report an Issue</a>
       </div>
     </aside>
@@ -742,12 +742,38 @@
         </ul>
       </section>
 
+      <section class="doc-section" id="privacy-policy">
+        <h2>Privacy Policy</h2>
+        <p class="section-desc">
+          Last updated: December 19, 2026 &middot; Covers the Qrway Android app (<code>com.qrway.app</code>), published by ayengcoding.
+        </p>
+        <ul class="info-list">
+          <li><strong>Summary:</strong> Qrway works on your phone. Your scans, generated codes, history, saved items and workflows stay on your device and are not uploaded to us. There is no Qrway account, no server of our own, no advertising and no analytics.</li>
+          <li><strong>Camera:</strong> Used only while the Scan screen is open to read codes. Frames are analysed on the device by Google ML Kit's bundled barcode model and are never saved or uploaded by Qrway.</li>
+          <li><strong>Content stored on your phone:</strong> Scan history, codes you create, favorites, workflows, activity feed and settings are kept in the app's private storage and excluded from cloud backup.</li>
+          <li><strong>Images and files:</strong> QR images are saved to <code>Pictures/Qrway</code> only when you tap Save. Files you import or export go only where you choose with Android's file picker.</li>
+          <li><strong>Premium subscription:</strong> Purchases are processed by Google Play; we never see your payment card. The app receives only whether your subscription is active and caches that on the phone for up to 7 days for offline use.</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="data-deletion">
+        <h2>Your Data &amp; Deletion</h2>
+        <p class="section-desc">
+          Qrway does not create accounts and does not collect personal information on a server, so there is no account or cloud data to delete.
+        </p>
+        <ul class="info-list">
+          <li><strong>Clear scan history:</strong> Qrway &rarr; Settings &rarr; Clear history.</li>
+          <li><strong>Remove everything:</strong> Uninstall Qrway (Android Settings &rarr; Apps &rarr; Qrway &rarr; Uninstall), or tap Clear storage.</li>
+          <li><strong>Premium subscription:</strong> Cancel in Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions.</li>
+        </ul>
+      </section>
+
       <nav class="doc-pager" aria-label="Page navigation">
         <a class="pager-card prev" href="#intro">
           <span class="pager-label">&larr; Previous</span>
           <span class="pager-title">Introduction to Qrway</span>
         </a>
-        <a class="pager-card next" href="privacy.html">
+        <a class="pager-card next" href="#privacy-policy">
           <span class="pager-label">Next &rarr;</span>
           <span class="pager-title">Privacy Policy</span>
         </a>
@@ -788,8 +814,8 @@
         { title: 'Safe One-Tap Workflows', sub: 'Workflows & Data', href: '#workflows' },
         { title: 'History & Organisation', sub: 'Workflows & Data', href: '#organise' },
         { title: 'Offline & Privacy', sub: 'Workflows & Data', href: '#privacy' },
-        { title: 'Privacy Policy', sub: 'Legal & Support', href: 'privacy.html' },
-        { title: 'Your Data & Deletion', sub: 'Legal & Support', href: 'delete-account.html' }
+        { title: 'Privacy Policy', sub: 'Legal & Support', href: '#privacy-policy' },
+        { title: 'Your Data & Deletion', sub: 'Legal & Support', href: '#data-deletion' }
       ];
 
       const modal = document.getElementById('searchModal');
