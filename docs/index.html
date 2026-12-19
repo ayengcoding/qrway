@@ -696,8 +696,10 @@
     .play-btn { margin-left: auto; position: sticky; right: 0; display: inline-flex; align-items: center; margin-block: 4px; line-height: 0; border-radius: 9px; flex: none; transition: transform .15s ease; box-shadow: 0 0 0 8px var(--bg-header); }
     .play-btn img { height: 40px; width: auto; display: block; }
     .play-btn:hover { transform: translateY(-1px); }
+    .play-float { display: none; }
     @media (max-width: 960px) {
-      .play-btn { position: fixed; right: 14px; bottom: 14px; margin: 0; z-index: 60; box-shadow: 0 6px 18px rgba(0,0,0,.35); border-radius: 10px; }
+      .play-header { display: none; }
+      .play-float { display: inline-flex; position: fixed; right: 14px; bottom: 14px; margin: 0; z-index: 60; box-shadow: 0 6px 18px rgba(0,0,0,.35); border-radius: 10px; }
       .play-btn img { height: 44px; }
       body { padding-bottom: 72px; }
     }
@@ -744,9 +746,10 @@
       <a class="subnav-tab" href="#privacy-policy">Privacy Policy</a>
       <a class="subnav-tab" href="#data-deletion">Your Data</a>
       <a class="subnav-tab" href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
-      <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="google-play-badge.png" alt="Get it on Google Play" /></a>
+      <a class="play-btn play-header" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="google-play-badge.png" alt="Get it on Google Play" /></a>
     </nav>
   </header>
+      <a class="play-btn play-float" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="google-play-badge.png" alt="Get it on Google Play" /></a>
 
   <div class="doc-shell">
     <aside class="doc-sidebar" aria-label="Documentation sections">
