@@ -692,6 +692,16 @@
         display: none;
       }
     }
+
+    .play-btn { margin-left: auto; position: sticky; right: 0; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; margin-block: 5px; border-radius: 9px; background: var(--brand); color: #fff !important; font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; box-shadow: 0 0 0 8px var(--bg-header); }
+    .play-btn:hover { filter: brightness(1.1); }
+    .play-btn small { font-weight: 500; opacity: .85; }
+    .feature-list { list-style: none; display: grid; gap: 14px; margin: 18px 0 8px; }
+    .feature-list li { padding: 14px 16px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--bg-surface); }
+    .feature-list li strong { display: block; margin-bottom: 4px; }
+    .why-box { margin: 22px 0 6px; padding: 16px 18px; border-radius: 12px; background: var(--brand-light); border: 1px solid var(--brand-border); }
+    .why-box h3 { font-size: 15px; margin-bottom: 6px; }
+    .doc-section h2 + p, .doc-section p + p { margin-top: 10px; }
   </style>
 </head>
 <body>
@@ -729,6 +739,7 @@
       <a class="subnav-tab" href="#privacy-policy">Privacy Policy</a>
       <a class="subnav-tab" href="#data-deletion">Your Data</a>
       <a class="subnav-tab" href="https://github.com/ayengcoding/qrway/issues" target="_blank" rel="noopener">Support</a>
+      <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.qrway.app" target="_blank" rel="noopener" title="Qrway on Google Play (link goes live after publishing)"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.5v19a1 1 0 0 0 1.5.86l16-9.5a1 1 0 0 0 0-1.72l-16-9.5A1 1 0 0 0 4 2.5z"/></svg><span>Get it on Google Play</span></a>
     </nav>
   </header>
 
@@ -776,9 +787,8 @@
 
         <section class="doc-section">
           <h2>What is Qrway?</h2>
-          <p class="section-desc">
-            Qrway is built as an <strong>offline-first QR &amp; barcode toolkit</strong> for Android. Your scans, saved codes, and workflows stay on your device — with zero ads, zero tracking, and no sign-in required.
-          </p>
+          <p class="section-desc">Qrway is built as an <strong>offline-first QR &amp; barcode toolkit</strong> for Android. Most QR apps only scan. Qrway covers the whole life of a code: reading it safely, creating your own, automating what happens next and keeping it all organised. Your scans, saved codes and workflows stay on your device, with no ads, no tracking and no sign-in.</p>
+          <p class="section-desc">The app is made for everyday people and small businesses alike: checking a link before opening it, sharing Wi-Fi with guests, putting a styled code on a menu or business card, or giving a team a one-tap routine. The core features are free. An optional <strong>Premium</strong> subscription through Google Play unlocks custom QR styles, frames with your own text and theme colors.</p>
 
           <div class="card-grid">
             <article class="feature-card">
@@ -814,93 +824,133 @@
             </article>
           </div>
         </section>
+        <section class="doc-section">
+          <h2>Why Qrway?</h2>
+          <p class="section-desc">QR codes are everywhere, and so are the risks and annoyances that come with them: unknown links, intrusive ads in free scanner apps, and codes that look dull or fail to scan. Qrway answers each of these.</p>
+          <ul class="feature-list">
+            <li><strong>Safety first</strong>Every result is previewed and every link needs your confirmation. Workflows only use fixed, validated actions.</li>
+            <li><strong>Privacy by default</strong>Works offline, needs no account and has no ads or analytics. Data never leaves your phone through Qrway.</li>
+            <li><strong>Codes that look like you</strong>Create 10 types of codes and, with Premium, give them your own style, frame and call to action while keeping them reliably scannable.</li>
+            <li><strong>Made for Android</strong>A modern, fast Material design with light and dark themes that works on phones of all sizes.</li>
+          </ul>
+        </section>
+
       </div>
 
       <div class="doc-page" data-page="scanner">
         <section class="hero-banner" id="scanner">
           <div class="eyebrow">Get started</div>
           <h1>Live Scanner</h1>
-          <p class="lead">Fast, on-device QR and barcode recognition powered by Google ML Kit — no internet connection required.</p>
+          <p class="lead">Fast, on-device QR and barcode recognition powered by Google ML Kit. No internet connection required.</p>
         </section>
         <section class="doc-section">
-          <div class="callout">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-            <div><strong>Offline &amp; Private:</strong> All scanning, QR generation, and workflows run locally on your Android device. Review our <a class="brand-link" href="#privacy-policy">Privacy Policy</a> anytime.</div>
-          </div>
-          <h2>Supported Formats &amp; Controls</h2>
-          <p class="section-desc">Point your camera at any code or import an image from your gallery. Qrway automatically detects the format and shows a safe preview before taking action.</p>
-          <ul class="step-list">
-            <li class="step-item"><span class="step-num">1</span><div><strong>2D &amp; 1D Barcodes:</strong> QR Code, EAN-8, EAN-13, UPC-A, UPC-E, Code 39, Code 93, Code 128, ITF, Codabar, Data Matrix, PDF417, and Aztec.</div></li>
-            <li class="step-item"><span class="step-num">2</span><div><strong>Camera Controls:</strong> Toggle flashlight in low light, pause/resume the live viewfinder, or enable continuous scanning for batch work.</div></li>
-            <li class="step-item"><span class="step-num">3</span><div><strong>Gallery Import &amp; Link Safety:</strong> Scan from screenshots or saved photos, and preview every URL in full before opening.</div></li>
+          <h2>Point, scan, decide</h2>
+          <p class="section-desc">Open the Scan tab and aim the camera at any code. Qrway reads it in a fraction of a second and shows you what is inside <em>before</em> anything happens. A website is displayed in full, a Wi-Fi code lists the network name, a contact card shows the details. You choose what to do next, so a code can never act behind your back.</p>
+          <ul class="feature-list">
+            <li><strong>Reads the codes you meet every day</strong>QR Code, EAN-8, EAN-13, UPC-A, UPC-E, Code 39, Code 93, Code 128, ITF, Codabar, Data Matrix, PDF417 and Aztec. That covers product barcodes, shipping labels, tickets, boarding passes and payment or menu QR codes.</li>
+            <li><strong>Built for real-world conditions</strong>Turn the flashlight on in dim rooms, pause the viewfinder to look at a result, or switch on continuous scanning to read a whole stack of codes in one session, for example when checking inventory or event tickets.</li>
+            <li><strong>Scan from a picture</strong>Got a QR code in a screenshot or a saved photo? Pick the image from your gallery and Qrway decodes it on the phone, without uploading it anywhere.</li>
+            <li><strong>Smart, safe results</strong>Qrway recognises links, Wi-Fi, email, phone, SMS, contacts, locations, calendar events, plain text and Qrway workflows, and offers the matching action. Links are shown in full and need your confirmation before they open.</li>
           </ul>
         </section>
+        <section class="doc-section">
+          <h2>Why the scanner matters</h2>
+          <p class="section-desc">QR codes are convenient, but they are also a popular way to hide malicious links, because a person cannot read a QR code by eye. A scanner that opens links straight away is a risk. Qrway is designed around the opposite idea: <strong>show first, act only when you agree</strong>.</p>
+          <div class="why-box"><h3>What this means for you</h3><p>You see the real destination of every link before you visit it, text-only codes never trigger anything, and Wi-Fi is never joined automatically. Because recognition runs on your device with a bundled model, scanning also works on a plane, in a basement or with mobile data switched off, and the camera image is never saved or sent anywhere.</p></div>
+        </section>
+
       </div>
 
       <div class="doc-page" data-page="creator">
         <section class="hero-banner" id="creator">
           <div class="eyebrow">Get started</div>
           <h1>Create Styled QR Codes</h1>
-          <p class="lead">Generate high-contrast, custom-styled QR codes for 10 different data types and export them as crisp PNGs.</p>
+          <p class="lead">Generate high-contrast, good-looking QR codes for 10 kinds of content and export them as crisp PNG images.</p>
         </section>
         <section class="doc-section">
-          <h2>10 Supported Code Types</h2>
-          <p class="section-desc">Build QR codes tailored to everyday tasks, then customise their appearance while keeping them scannable.</p>
-          <ul class="info-list">
-            <li><strong>Code Types:</strong> Website URL, Plain Text, Wi-Fi Network, Email, Phone Number, SMS, Contact Card (vCard), Location, Calendar Event, and Qrway Workflow.</li>
-            <li><strong>Visual Customisation:</strong> Pick foreground and background colors, adjust output size, set error correction level (L, M, Q, H), and add an optional centre logo.</li>
-            <li><strong>Save &amp; Share:</strong> Save directly to <code>Pictures/Qrway</code> as PNG or share via Android's system share sheet.</li>
+          <h2>From idea to code in seconds</h2>
+          <p class="section-desc">Open the Create tab, choose what the code should do, fill in the details and your code appears instantly in the preview. You can save it to your gallery, share it with any app or keep it in your library for later.</p>
+          <ul class="feature-list">
+            <li><strong>10 code types</strong>Website, plain text, Wi-Fi network, email, phone number, SMS, contact card (vCard), location, calendar event and Qrway workflow. Each type has its own simple form, so nobody has to remember special QR syntax.</li>
+            <li><strong>Share your Wi-Fi without spelling the password</strong>A Wi-Fi code lets guests join by scanning. Qrway warns you that the code contains the network password so you share it carefully.</li>
+            <li><strong>Business cards, menus, events</strong>Put a contact card on a flyer, link a menu, invite people to an event with a calendar code, or point to an exact map location.</li>
+            <li><strong>Colors, size and reliability</strong>Choose foreground and background colors, output size up to print resolution, and the error-correction level (L, M, Q or H). Higher levels let a code stay readable even if it is partly damaged or covered by a logo.</li>
+            <li><strong>Centre logo</strong>Add your own logo or a Qrway badge in the middle. Qrway checks that the code remains readable and warns you about low-contrast color choices.</li>
+            <li><strong>Save and share</strong>Export a PNG to <code>Pictures/Qrway</code> or share it through Android's share sheet. Nothing is uploaded by Qrway.</li>
           </ul>
         </section>
+        <section class="doc-section">
+          <h2>Qrway Premium: styles, frames and theme colors</h2>
+          <p class="section-desc">The scanner, all 10 code types, colors, size, error correction, logo and workflows are free. Premium adds the creative layer for people who want their codes to stand out:</p>
+          <ul class="feature-list">
+            <li><strong>Custom styles and presets</strong>Dot, rounded and fluid patterns, different corner-eye shapes and colors, gradients, and ready-made style presets such as Ocean, Sunflower, Luxury and Coffee.</li>
+            <li><strong>Frames and text</strong>Add a frame with your own call to action such as SCAN ME, and an optional second line. Place it on top, at the bottom or on the side.</li>
+            <li><strong>Theme colors</strong>Make the whole app red, orange, pink or any custom color. The default teal stays free.</li>
+          </ul>
+          <div class="why-box"><h3>Why styling matters</h3><p>A plain black-and-white square is easy to ignore. A code that matches your brand and tells people what to do gets noticed and scanned more often, on posters, packaging, menus and business cards. Styled codes are tested to still decode, and the preview warns you when a color combination is too faint to scan reliably. Premium is a Google Play subscription that you can cancel at any time; no Qrway account is needed.</p></div>
+        </section>
+
       </div>
 
       <div class="doc-page" data-page="workflows">
         <section class="hero-banner" id="workflows">
           <div class="eyebrow">Workflows &amp; Data</div>
           <h1>One-Tap QR Workflows</h1>
-          <p class="lead">Chain multiple predefined actions into a single QR code or JSON file — validated and confirmed step by step.</p>
+          <p class="lead">Chain several predefined actions into one tap, or put the whole sequence inside a QR code and share it. Validated, and confirmed step by step.</p>
         </section>
         <section class="doc-section">
-          <h2>Predefined Actions &amp; Safety</h2>
-          <p class="section-desc">Qrway workflows let you automate repetitive tasks without writing code or granting risky permissions.</p>
-          <ul class="info-list">
-            <li><strong>Supported Actions:</strong> Open a website, launch an app, show a message, copy text, open the dialer, draft an SMS or email, search a map, open Wi-Fi settings, start a timer, share text, or open a document.</li>
-            <li><strong>Shareable Format:</strong> Export any workflow as a scannable Qrway QR code or a JSON file to share with other Qrway users.</li>
-            <li><strong>Step-by-Step Confirmation:</strong> Every workflow is validated and shown to you before it runs, and Qrway asks before each step that opens another app.</li>
+          <h2>Automation without risk</h2>
+          <p class="section-desc">A workflow is a short list of steps that Qrway runs for you in order. For example: show a message, open a web page, copy a text, then start a 10-minute timer. Build it once in the editor, then run it from your library, or turn it into a QR code that anyone with Qrway can scan.</p>
+          <ul class="feature-list">
+            <li><strong>A fixed set of safe actions</strong>Open a website, launch an app, show a message, copy text, open the dialer, draft an SMS or email, search a map, open Wi-Fi settings, start a timer, share text or open a document. There is no scripting, no shell and no downloaded code.</li>
+            <li><strong>You stay in control</strong>Qrway shows the complete workflow before it runs and asks before every step that leaves the app. Calls, SMS and emails are only prepared, and you press send yourself. Qrway never grants permissions or joins networks by itself.</li>
+            <li><strong>Share as QR or file</strong>Export any workflow as a scannable QR code or a JSON file. Imported workflows are checked and validated against strict limits before you can run them.</li>
+            <li><strong>No secrets inside</strong>Workflows must not contain passwords, API keys or tokens, and Qrway warns you if it detects something that looks like one.</li>
           </ul>
+          <div class="why-box"><h3>Why this matters</h3><p>Automation features are powerful, and that is exactly why they are risky: a QR code that silently runs commands would be a serious security problem. Qrway's workflows deliberately trade unlimited power for safety. They are useful for daily routines, classroom or office handouts, event check-ins or support instructions, while a scanned code can never do more than the fixed actions you are asked to confirm.</p></div>
         </section>
+
       </div>
 
       <div class="doc-page" data-page="organise">
         <section class="hero-banner" id="organise">
           <div class="eyebrow">Workflows &amp; Data</div>
           <h1>History &amp; Organisation</h1>
-          <p class="lead">Keep your scanned and created QR codes tidy with local history, favorites, search, and CSV export.</p>
+          <p class="lead">Keep everything you scanned or created tidy, searchable and easy to export.</p>
         </section>
         <section class="doc-section">
-          <h2>Managing Your Library</h2>
-          <ul class="info-list">
-            <li><strong>History &amp; Favorites:</strong> Automatically log scans (can be turned off in Settings) and star important codes for quick access.</li>
-            <li><strong>Search &amp; Filters:</strong> Filter by code type, source (scanned vs. created), or keyword.</li>
-            <li><strong>Bulk &amp; Item Actions:</strong> Rename, duplicate, delete individual items, or export your library to CSV via Android's file picker.</li>
+          <h2>Your personal library</h2>
+          <p class="section-desc">Every code you scan or create can be kept in the Library tab, so you never have to find the same poster or receipt again. History is on your phone only, and you decide what is stored.</p>
+          <ul class="feature-list">
+            <li><strong>History you control</strong>Turn scan history on or off, choose how many days entries are kept and clear everything with one tap. Entries are removed automatically when they expire.</li>
+            <li><strong>Favorites, search and filters</strong>Star the codes you need often, search by keyword and filter by type or by whether the code was scanned or created.</li>
+            <li><strong>Manage items</strong>Rename, duplicate or delete any item. Created codes keep their style, so a styled code looks the same when you open it again.</li>
+            <li><strong>Export when you need it</strong>Export your library to CSV through Android's file picker, or save any code image as a PNG. Import workflows from JSON files or QR codes.</li>
           </ul>
+          <div class="why-box"><h3>Why organisation matters</h3><p>QR codes often hold things you need again later, such as Wi-Fi details, tickets, product pages or contact cards. A searchable library turns one-off scans into a useful personal archive, and because it is stored privately on your device, it stays yours. It is also excluded from Android cloud backup.</p></div>
         </section>
+
       </div>
 
       <div class="doc-page" data-page="privacy">
         <section class="hero-banner" id="privacy">
           <div class="eyebrow">Workflows &amp; Data</div>
           <h1>Offline &amp; Privacy</h1>
-          <p class="lead">Qrway is designed from the ground up to work completely offline with zero tracking.</p>
+          <p class="lead">Qrway is designed to work completely offline, with no account and no tracking.</p>
         </section>
         <section class="doc-section">
-          <h2>Private by Design</h2>
-          <ul class="info-list">
-            <li><strong>No Account Required:</strong> Start scanning and creating immediately without sign-ups or cloud sync.</li>
-            <li><strong>On-Device Processing:</strong> Camera frames and QR generation happen locally on your phone.</li>
-            <li><strong>Light &amp; Dark Themes:</strong> Clean interface that adapts to your system or manual preference.</li>
+          <h2>Private by design</h2>
+          <p class="section-desc">Many QR apps are free because they show ads and collect data. Qrway takes a different approach: the app does its work on your phone, so it has no reason to collect anything about you.</p>
+          <ul class="feature-list">
+            <li><strong>No account needed</strong>Open the app and start. There is nothing to sign up for, no password to remember and no profile about you.</li>
+            <li><strong>On-device processing</strong>Camera frames are analysed locally by a bundled model, and QR codes are generated locally. Your scans, codes, history and workflows are never uploaded by Qrway.</li>
+            <li><strong>No ads and no analytics</strong>Qrway contains no advertising and no analytics or tracking SDKs, so no one builds a profile from what you scan.</li>
+            <li><strong>Minimal permissions</strong>Camera for scanning, vibration for feedback, and a permission to ask your clock app to start a timer when a workflow asks for it. Storage access is only used on Android 9 and older to save images.</li>
+            <li><strong>Light and dark themes</strong>A clean interface that follows your system setting or your own choice.</li>
           </ul>
+          <div class="why-box"><h3>Why this matters</h3><p>A tool that looks at your camera and opens links on your behalf needs to be trustworthy. Keeping everything on the device means there is nothing to leak, nothing to sell and nothing that stops working when you are offline. Read the full <a class="brand-link" href="#privacy-policy">Privacy Policy</a> for the details, including how Google Play handles optional Premium subscriptions.</p></div>
         </section>
+
       </div>
 
       <div class="doc-page" data-page="privacy-policy">
